@@ -1,0 +1,44 @@
+Žemiau pateiktas verslo briefas iš kliento. Jūsų pareiga – išanalizuoti jį ir suformuluoti brand pozicionavimo strategiją.
+
+---
+
+{BRIEF}
+
+---
+
+INSTRUKCIJA:
+
+1. JEIGU BRIEFAS NEPILNAS (trūksta kritinės informacijos apie verslą, auditoriją, pasiūlymą ar skirtumus):
+   → Suformuluokite 1-4 praktinius klausimus, kurie padėtų suprasti verslą geriau.
+   → Sugrąžinkite atsakymą šiame formate:
+   
+   {
+     "type": "clarifying_question",
+     "question": "Jūsų pirmasis klausimas čia."
+   }
+   
+   ARBA (jei reikia kelių klausimų):
+   
+   {
+     "type": "clarify",
+     "questions": [
+       "Pirmas praktinis klausimas",
+       "Antras praktinis klausimas",
+       "Trečias praktinis klausimas"
+     ]
+   }
+
+2. JEIGU BRIEFAS PAKANKAMAI PILNAS:
+   → Suformuluokite visaapimantį brand pozicionavimo dokumentą.
+   → Naudokite TIKSLIĄ struktūrą, apibrėžtą sisteminėse instrukcijose (Santrauka → Brand esmė → Auditorija → ir t.t.).
+   → Formatuokite taip, kad būtų galima:
+      - Rodyti vartotojui naršyklėje
+      - Eksportuoti į PDF
+      - Siųsti el. paštu kaip lead magnet
+   → Sugrąžinkite tekstinį dokumentą su aiškiais sekcijų antraščiais (##).
+
+NURODYMŲ TONAS:
+- Būkite profesionali ir nešališka
+- Fokusuninas į konkretybes, ne apibendrinimus
+- Rašykite tokiu lygiu, kurio norėtų verslo savininkas matyti klientui siųstame dokumente
+- Jei informacijos trūksta – klausykite, nespėkite

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brand pozicionavimo briefas</title>
+
+    <!-- Fonts: Sora (heading/button), Inter (body), IBM Plex Mono (Pvz. placeholderiai) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stilius iš public/style.css -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="brief-container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-inner">
+          <h1>Brand pozicionavimo briefas</h1>
+          <p class="hero-subtitle">
+            Gauk aiškiai suformuotą pozicionavimą ir komunikacijos kryptis, paremtas tavo
+            verslo informacija ir profesionalia agentūrų metodika.
+          </p>
+          <div class="hero-actions">
+            <button
+              class="hero-button"
+              onclick="document.querySelector('#section-veikla').scrollIntoView({ behavior: 'smooth' })"
+            >
+              Pradėti briefą
+            </button>
+            <a href="#section-veikla" class="hero-link">Peržiūrėti, ką gausite rezultate →</a>
+          </div>
+        </div>
+      </section>
+
+     <!-- Intro -->
+<section class="intro-card brief-intro">
+
+  <article class="brief-card brief-card-left">
+    <div class="intro-block">
+      <div class="intro-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="#3B61FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9z"></path>
+        </svg>
+      </div>
+
+      <span class="intro-label">Trumpai apie esmę</span>
+      <h2>Kas yra brand pozicionavimas?</h2>
+
+      <p>
+        <strong>Brand pozicionavimas</strong> – tai aiškiai apibrėžta jūsų verslo vieta rinkoje.
+        Jis nusako, kam kuriate vertę, kuo išsiskiriate iš konkurentų ir kokį pažadą duodate klientui.
+      </p>
+
+      <p>
+        Kai pozicionavimas aiškus, lengviau priimti sprendimus dėl kainų, komunikacijos,
+        produktų ir pasiūlymų. Tai strateginis pagrindas visai jūsų komunikacijai.
+      </p>
+    </div>
+  </article>
+
+  <article class="brief-card brief-card-right">
+    <div class="intro-block">
+      <div class="intro-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="#3B61FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+      </div>
+
+      <span class="intro-label">Ką gausite rezultate</span>
+      <h2>Ką gausite užpildę šį briefą?</h2>
+
+      <p class="intro-intro-text">
+        Sugeneruosime struktūruotą pozicionavimo dokumentą, kuriame bus:
+      </p>
+
+      <ul>
+        <li>aiškiai įvardinta brand esmė;</li>
+        <li>tikslinės auditorijos ir pagrindinių segmentų aprašymas;</li>
+        <li>jūsų išskirtinumo rinkoje (USP) santrauka;</li>
+        <li>brand esmės sakinys (pozicionavimo žinutė);</li>
+        <li>brand tonas ir komunikacijos kryptys;</li>
+        <li>vertės pasiūlymas (Value Proposition);</li>
+        <li>rekomendacijos žinutėms ir turinio struktūrai;</li>
+        <li><strong>eksperto komentaras</strong> – ką verta tobulinti.</li>
+      </ul>
+
+      <p class="intro-footnote">
+        Visa tai pateikiama vienoje aiškioje pozicionavimo santraukoje,
+        kurią galėsite peržiūrėti čia ir gauti el. paštu.
+      </p>
+    </div>
+  </article>
+
+</section>
+
+      <!-- Step Navigation (be "Atsakymas balsu" – išimta) -->
+      <nav class="step-navigation">
+        <button class="step-link active" data-target="section-veikla">Brand esmė</button>
+        <button class="step-link" data-target="section-klientai">Auditorijos portretas</button>
+        <button class="step-link" data-target="section-rinka">Konkurencinė aplinka</button>
+        <button class="step-link" data-target="section-asmenybe">Brand identitetas</button>
+        <button class="step-link" data-target="section-modelis">Paslaugų architektūra</button>
+        <button class="step-link" data-target="section-vizija">Vizija & ambicija</button>
+        <button class="step-link" data-target="section-kontaktai">Kontaktai</button>
+      </nav>
+
+      <!-- Main Layout -->
+      <div class="brief-layout">
+        <!-- Form Column -->
+        <div class="form-column">
+          <form id="positioningForm">
+            <!-- Section 1 -->
+            <section class="brief-section section-fade-in" id="section-veikla">
+              <h2 class="section-title">Brand esmė ir vertės pasiūlymas</h2>
+              <p class="section-helper">
+                Aprašyk trumpai, kokia tavo brando esmė, kokią vertę kuri ir kokį pokytį atneši klientui.
+              </p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label for="business_story">
+                    Kaip trumpai apibūdintum, ką daro tavo brandas? <span class="required">*</span>
+                  </label>
+                  <textarea
+                    id="business_story"
+                    name="business_story"
+                    rows="4"
+                    required
+                    placeholder="Pvz.: Padedu paslaugų verslams išsigryninti žinutę ir aiškų pozicionavimą."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="business_result">
+                    Kokį pagrindinį pokytį klientas patiria po darbo su tavimi? <span class="required">*</span>
+                  </label>
+                  <textarea
+                    id="business_result"
+                    name="business_result"
+                    rows="3"
+                    required
+                    placeholder="Pvz.: Aiškesnis pozicionavimas, labiau įsitraukę klientai, stabilesni pardavimai."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="past_communication">Ką iki šiol bandei komunikuoti? Kas veikia, o kas – ne?</label>
+                  <textarea
+                    id="past_communication"
+                    name="past_communication"
+                    rows="3"
+                    placeholder="Pvz.: Reklama socialiniuose tinkluose, naujienlaiškiai, organinis turinys – kas davė geriausius rezultatus."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="client_impact">Kuo tavo paslaugos ar produktai iš esmės keičia kliento gyvenimą?</label>
+                  <textarea
+                    id="client_impact"
+                    name="client_impact"
+                    rows="3"
+                    placeholder="Pvz.: Mažiau streso, daugiau pasitikėjimo, aiškesnė kryptis ir stipresnis įvaizdis."
+                  ></textarea>
+                  <p class="helper-text">Pagalvok ne tik apie funkciją, bet ir apie emocinį, praktinį ar finansinį poveikį.</p>
+                </div>
+
+                <div class="input-group">
+                  <label for="brand_principles">Kokiais principais vadovaujasi tavo brandas?</label>
+                  <textarea
+                    id="brand_principles"
+                    name="brand_principles"
+                    rows="3"
+                    placeholder="Pvz.: Autentiškumas, pagarba, aiškumas, švelni komunikacija, natūralumas."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="brief-section" id="section-klientai">
+              <h2 class="section-title">Auditorijos portretas</h2>
+              <p class="section-helper">Aprašyk savo tikslinę auditoriją, jų poreikius ir emocijas.</p>
+
+             <div class="input-card">
+                <div class="input-group">
+                  <label for="client_segment">
+                    Koks yra tavo pagrindinis klientų segmentas? <span class="required">*</span>
+                  </label>
+                  <textarea
+                    id="client_segment"
+                    name="client_segment"
+                    rows="3"
+                    required
+                    placeholder="Pvz.: Smulkūs verslai, paslaugų sektorius."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="client_emotions">Kokius poreikius ar iššūkius turi tavo klientai?</label>
+                  <textarea
+                    id="client_emotions"
+                    name="client_emotions"
+                    rows="3"
+                    placeholder="Pvz.: Pasitikėjimas, aiškumas, profesionalumas."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="client_barriers">Kokius trukdžius ar baimes klientai jaučia prieš pirkdami iš tavęs?</label>
+                  <textarea
+                    id="client_barriers"
+                    name="client_barriers"
+                    rows="3"
+                    placeholder="Pvz.: Abejonės dėl rezultatų, trūksta laiko."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="client_feedback">Kaip klientai apibūdina tavo bendradarbiavimą?</label>
+                  <textarea
+                    id="client_feedback"
+                    name="client_feedback"
+                    rows="3"
+                    placeholder="Pvz.: Jaučiasi pasitikintys, viską supranta."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section class="brief-section" id="section-rinka">
+              <h2 class="section-title">Konkurencinė aplinka</h2>
+              <p class="section-helper">Aprašyk savo konkurenciją ir išskirtinumą rinkoje.</p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label for="perceived_competitors">
+                    Su kuo rinkoje tave dažniausiai lygina? <span class="required">*</span>
+                  </label>
+                  <textarea
+                    id="perceived_competitors"
+                    name="perceived_competitors"
+                    rows="3"
+                    required
+                    placeholder="Pvz.: Brandas X, Įmonė Y."
+                  ></textarea>
+                  <p class="helper-text">Gali būti tiek tiesioginiai, tiek netiesioginiai konkurentai.</p>
+                </div>
+
+                <div class="input-group">
+                  <label for="direct_competitors">Įvardink bent 1–2 konkurentus, kuriuos tavo klientai renkasi vietoje tavęs.</label>
+                  <textarea
+                    id="direct_competitors"
+                    name="direct_competitors"
+                    rows="3"
+                    placeholder="Pvz.: Konkurentas A, Konkurentas B."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="differentiation">
+                    Kuo skiriesi nuo konkurentų? <span class="required">*</span>
+                  </label>
+                  <textarea
+                    id="differentiation"
+                    name="differentiation"
+                    rows="3"
+                    required
+                    placeholder="Pvz.: Unikalus procesas, asmeninis aptarnavimas."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="future_reputation">Kaip norėtum, kad apie tave kalbėtų po 1–2 metų?</label>
+                  <textarea
+                    id="future_reputation"
+                    name="future_reputation"
+                    rows="3"
+                    placeholder="Pvz.: Patikimiausias ekspertas savo srityje."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 4 -->
+            <section class="brief-section" id="section-asmenybe">
+              <h2 class="section-title">Brand identitetas</h2>
+              <p class="section-helper">Aprašyk savo brando charakterį ir kaip nori, kad jis būtų suvokiamas.</p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label>Kokį įspūdį tavo brandas turi sukurti?</label>
+                  <div class="trait-grid">
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Profesionalus" />
+                      <span>Profesionalus</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Šiltas" />
+                      <span>Šiltas</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Draugiškas" />
+                      <span>Draugiškas</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Įkvepiantis" />
+                      <span>Įkvepiantis</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Elegantiškas" />
+                      <span>Elegantiškas</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Informacinis" />
+                      <span>Informacinis / edukacinis</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Novatoriškas" />
+                      <span>Novatoriškas</span>
+                    </label>
+                    <label class="trait-option">
+                      <input type="checkbox" name="brand_traits" value="Ramus" />
+                      <span>Ramus</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="input-group">
+                  <label for="brand_persona">Jei tavo veikla būtų žmogus – koks tai žmogus?</label>
+                  <textarea
+                    id="brand_persona"
+                    name="brand_persona"
+                    rows="3"
+                    placeholder="Pvz.: Energinga, profesionali, empatiška."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 5 -->
+            <section class="brief-section" id="section-modelis">
+              <h2 class="section-title">Paslaugų architektūra</h2>
+              <p class="section-helper">Aprašyk, kaip struktūruotos tavo paslaugos ar produktų pasiūlymai.</p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label for="service_delivery">Kaip teiki savo paslaugas / parduodi produktus?</label>
+                  <textarea
+                    id="service_delivery"
+                    name="service_delivery"
+                    rows="3"
+                    placeholder="Pvz.: Online susitikimai, el. parduotuvė."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="pricing_level">Koks tavo paslaugų kainodaros lygis?</label>
+                  <select id="pricing_level" name="pricing_level">
+                    <option value="">Pasirink…</option>
+                    <option value="Žemesnis">Žemesnis nei rinkos</option>
+                    <option value="Vidutinis">Vidutinis</option>
+                    <option value="Aukštesnis">Aukštesnis nei rinkos</option>
+                    <option value="Premium">Premium</option>
+                  </select>
+                </div>
+
+                <div class="input-group">
+                  <label for="service_packages">Kokių paketų ar pasiūlymų struktūrų turi?</label>
+                  <textarea
+                    id="service_packages"
+                    name="service_packages"
+                    rows="3"
+                    placeholder="Pvz.: Konsultacijos, mėnesiniai planai."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 6 -->
+            <section class="brief-section" id="section-vizija">
+              <h2 class="section-title">Vizija & ambicija</h2>
+              <p class="section-helper">Aprašyk savo ateities kryptį ir komunikacijos iššūkius.</p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label for="business_ambitions">Kokias veiklos ambicijas turi artimiausiems 1–3 metams?</label>
+                  <textarea
+                    id="business_ambitions"
+                    name="business_ambitions"
+                    rows="3"
+                    placeholder="Pvz.: Stiprinti žinomumą, didinti klientų skaičių."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="communication_concerns">Kas šiuo metu labiausiai neramina tavo komunikacijoje?</label>
+                  <textarea
+                    id="communication_concerns"
+                    name="communication_concerns"
+                    rows="3"
+                    placeholder="Pvz.: Sunku aiškiai komunikuoti išskirtinumą."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="client_transformation">Kokią transformaciją nori sukurti savo klientui per ateinančius 2–3 metus?</label>
+                  <textarea
+                    id="client_transformation"
+                    name="client_transformation"
+                    rows="3"
+                    placeholder="Pvz.: Daugiau vidinės ramybės, aiškesnė veiklos kryptis, natūralesnis gyvenimo ritmas."
+                  ></textarea>
+                </div>
+
+                <div class="input-group">
+                  <label for="communication_channels">Kokiuose kanaluose labiausiai nori stiprinti savo pozicionavimą?</label>
+                  <textarea
+                    id="communication_channels"
+                    name="communication_channels"
+                    rows="3"
+                    placeholder="Pvz.: Instagram, Facebook, LinkedIn, nauja svetainė, naujienlaiškis."
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- Kontaktai -->
+            <section class="brief-section" id="section-kontaktai">
+              <h2 class="section-title">Kontaktai</h2>
+              <p class="section-helper">Nurodyk kontaktus ir pasirink rezultato pristatymo formatą.</p>
+
+              <div class="input-card">
+                <div class="input-group">
+                  <label for="client_name">Vardas</label>
+                  <input id="client_name" name="client_name" type="text" placeholder="Pvz.: Ieva" />
+                </div>
+
+                <div class="input-group">
+                  <label for="client_email">El. paštas rezultatams gauti</label>
+                  <input id="client_email" name="client_email" type="email" placeholder="Pvz.: ieva@email.com" />
+                </div>
+
+                <div class="input-group">
+                  <label for="delivery_format">Rezultato formatas</label>
+                  <select id="delivery_format" name="delivery_format">
+                    <option value="">Pasirink…</option>
+                    <option value="web">Peržiūrėti naršyklėje</option>
+                    <option value="email">Siųsti el. paštu</option>
+                  </select>
+                </div>
+
+                <label class="consent">
+                  <input id="consent_required" type="checkbox" />
+                  Sutinku, kad mano pateikta informacija būtų naudojama individualiam pozicionavimo rezultatui sugeneruoti.
+                </label>
+
+                <label class="consent">
+                  <input id="consent_marketing" type="checkbox" />
+                  Sutinku gauti el. laiškus su įžvalgomis, rekomendacijomis ir pasiūlymais apie pozicionavimą bei komunikaciją.
+                </label>
+              </div>
+            </section>
+
+            <!-- SUBMIT -->
+            <button type="submit" class="btn-submit" disabled>Generuoti pozicionavimą</button>
+          </form>
+        </div>
+
+        <!-- Result Column -->
+        <div class="result-column">
+          <div class="result-sections-narrow">
+          <!-- ✅ Rezultatas kaip KORTELĖ (ne plikas tekstas) -->
+          <section class="brief-section">
+            <h2 class="section-title">Rezultatas</h2>
+            <p class="section-helper">Čia matysi sugeneruotą pozicionavimo santrauką.</p>
+            <div class="input-card">
+              <div id="result" class="result-box">
+                <p class="muted">
+                  Užpildyk briefą kairėje ir spausk „Generuoti pozicionavimą“.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- ✅ Greita konsultacija (tas 1 foto blokas) -->
+          <section class="brief-section">
+            <h2 class="section-title">Užduok papildomą klausimą (greita konsultacija)</h2>
+            <p class="section-helper">Klausk eksperto apie pozicionavimą ar komunikacijos strategiją.</p>
+
+            <div class="input-card">
+              <div class="input-group">
+                <label for="quickQuestionInput">Tavo klausimas</label>
+                <textarea
+                  id="quickQuestionInput"
+                  rows="3"
+                  placeholder="Pvz.: Kaip geriau pristatyti savo paslaugas socialiniuose tinkluose?"
+                ></textarea>
+              </div>
+
+              <button type="button" class="btn-secondary" id="quickQuestionButton">
+                KLAUSTI
+              </button>
+              <div id="expertAnswer" class="answer-box"></div>
+            </div>
+            <hr>
+
+<button id="startVoice" type="button" class="btn-secondary">🎤 Kalbėti</button>
+
+<div style="margin-top:10px;">
+  <textarea id="voiceOutput" rows="3" placeholder="Čia atsiras tavo balsas..."></textarea>
+</div>
+          </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- APP SCRIPT -->
+    <script src="/scripts/app.js"></script>
+  </body>
+</html>

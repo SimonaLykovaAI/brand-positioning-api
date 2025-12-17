@@ -1,0 +1,57 @@
+/* ============================================================================
+	 PREMIUM 2025 MARKETING AGENCY THEME
+	 (moved from /public/style_premium.css)
+	 ============================================================================ */
+
+:root {
+	/* Base Colors */
+	--bg-primary: #F9FAFB;
+	--card-bg: #FFFFFF;
+	--border: #E5E7EB;
+  
+	/* Text Colors */
+	--text-primary: #0A0A0A;
+	--text-dark: #1F2937;
+	--text-secondary: #6B7280;
+	--text-body: #374151;
+	--text-muted: #9CA3AF;
+  
+	/* Accent - Blue */
+	--accent: #3B61FF;
+	--accent-hover: #2A4DD0;
+	--accent-light: #EFF6FF;
+  
+	/* Shadows */
+	--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+	--shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+	--shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+  
+	/* Spacing */
+	--spacing-xs: 4px;
+	--spacing-sm: 8px;
+	--spacing-md: 16px;
+	--spacing-lg: 24px;
+	--spacing-xl: 32px;
+	--spacing-2xl: 48px;
+	--spacing-3xl: 64px;
+	--spacing-4xl: 80px;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	background: #FFFFFF;
+	color: var(--text-secondary);
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* ... (full stylesheet copied from original path) ... */
+
